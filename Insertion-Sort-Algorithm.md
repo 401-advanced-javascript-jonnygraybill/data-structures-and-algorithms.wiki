@@ -7,6 +7,8 @@ The insertion sort method is a way of sorting arrays, basically by dividing it i
 
 ### Visual
 
+[Sort In Progress](https://miro.medium.com/max/1842/1*czZE-s6N2oMmbBXzWpvz6w.png)
+
 
 ### Pseudo Code
 
