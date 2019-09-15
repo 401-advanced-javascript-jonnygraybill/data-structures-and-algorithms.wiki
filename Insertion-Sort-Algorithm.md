@@ -30,17 +30,20 @@ The insertion sort method is a way of sorting arrays, basically by dividing it i
 
 ### Algorithm
 
+It starts with a for loop that begins at position 1 of the index (the second position in an array), iterates over the entire length of the array, and increased one index position each loop.
+
+variable "j" gets assigned as "i" minus one. Meaning whatever index position "i" is at a given point, "j" will be one behind it. We will also instantiate a "temp" variable, assigned as the value of the position of the array that "i" is currently on. Now we are ready to begin our while loop - which is where the magic happens!
+
+While "j" is less than or equal to 0 (remember "j" is just the index position of "i" minus one, AND temp (the value of the index position that "i" is on) is less than the value of whichever index position "j" is at, we'll progress forward. If either or both of these conditions are false, we'll go to the next iteration of our parent for loop.
+
+If both the previously defined conditions are true, we are going to assign the value of "j" + 1 index position
+
 ```JavaScript
 function insertionSort(arr){
  for(let i = 1 ; i < arr.length ; i++){
-   console.log('i =',i);
    let j = i - 1;
-   console.log('j =',j);
    let temp = arr[i];
-   console.log('temp =',temp);
    while( j >= 0 && temp < arr[j]){
-     console.log('j =', j , j>=0);
-     console.log('temp=',temp, temp<arr[j]);
      arr[j + 1] = arr[j];
      console.log(arr[j+1]);
      j = j - 1;
