@@ -48,6 +48,23 @@ ALGORITHM Merge(left, right, arr)
 
 ### Algorithm
 
+It starts with defining our function, which we'll call mergeSort, and it will take in the array that we want to perform the merge sort on. To begin this, we want what will be called a "pivot" which will define the split between how we'll divide the array. We will set the variable of "mid" as the middle point of the array, and this will be our pivot.
+
+Then we actually need to divide our array. We'll make a leftArray variable to include the array at from index position 0, to our mid variable. Then we'll make rightArray go from our mid variable to the end of our array. Now we've partitioned our array.
+
+Now we'll need to create a function inside of our function that accepts our two partitioned sections of our original array. Inside this function we'll instantiate a variable called mergedArray that will be an empty array, which we'll pass our final result into.
+
+Now we'll set the beginning number of both of our partitioned arrays to 0. Next we'll go into our loop.
+
+We'll instantiate a while loop that runs as long as the index position of our left array is less than the length of our left array. AND we'll have the same condition on our right array too.
+
+As long as both of those conditions are true, we'll do the following work:
+
+If the value of the current index position of leftArray is less than the value of the current index position of the rightArray, push the value of the current index position of leftArray into our previously empty mergedArray array, and then increase the index position by 1, then continue. If the same is true but for the right array, do the same thing.
+
+Now we need to combine our left and right arrays. We'll do that via concatenation. Now all we have to do, is call and return our merge function, calling the mergeSort function inside of it, accepting the leftArray, and call mergeSort again, accepting the rightArray. The merge function will then take these two array, called by the mergeSort(s) inside, and will arrange them as needed. You now have a completely sorted array through a merge sorting method.
+
+
 ```JavaScript
 function mergeSort(arr) {
   // if the array is 1 number return array
@@ -62,7 +79,7 @@ function mergeSort(arr) {
   
   // function called merge that accepts slices
   const merge = (leftArray, rightArray) => {
-    // initialize an empty array to holdt he result
+    // initialize an empty array to hold the result
     const mergedArray = [];
     
     // set leftIndex and rightIndex to a 0 to track indexes as we sort
@@ -89,16 +106,15 @@ function mergeSort(arr) {
   return merge(mergeSort(leftArray), mergeSort(rightArray));
 }
 
-
-mergeSort([34, 203, 3, 746, 200, 984, 198, 764, 9,1, 6, 3, 2, 4, 7]);
+mergeSort([24, 103, 7, 542, 198, 747, 525, 885, 9, 17, 22, 14, 2, 9, 7]);
 ```
 
 ### Readings and Resources
 
 #### Watch
 
-* 
+* [HackerRank](https://www.youtube.com/watch?v=KF2j-9iSf4Q)
 
 #### Read
 
-* 
+* [Programming JS: Merge Sort](https://hackernoon.com/programming-with-js-merge-sort-deb677b777c0)
