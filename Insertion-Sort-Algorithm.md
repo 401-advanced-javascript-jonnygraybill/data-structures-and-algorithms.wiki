@@ -2,6 +2,8 @@
 
 ### What is it?
 
+The insertion sort method is a way of sorting arrays, basically by dividing it into two different sections - sorted, and unsorted. From there, you compare what is sorted against what is unsorted, and swap index positions as you go along.
+
 
 ### Visual
 
@@ -25,6 +27,30 @@
 ```
 
 ### Algorithm
+
+```JavaScript
+function insertionSort(arr){
+ for(let i = 1 ; i < arr.length ; i++){
+   console.log('i =',i);
+   let j = i - 1;
+   console.log('j =',j);
+   let temp = arr[i];
+   console.log('temp =',temp);
+   while( j >= 0 && temp < arr[j]){
+     console.log('j =', j , j>=0);
+     console.log('temp=',temp, temp<arr[j]);
+     arr[j + 1] = arr[j];
+     console.log(arr[j+1]);
+     j = j - 1;
+     console.log(j);
+     arr[j + 1] = temp;
+     console.log(arr[j+1]);
+   }
+ }
+ return arr;
+}
+insertionSort([9,8,7,6]);
+```
 
 
 ### Readings and Resources
