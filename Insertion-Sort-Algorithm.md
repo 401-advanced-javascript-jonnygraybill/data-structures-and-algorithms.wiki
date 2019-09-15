@@ -36,7 +36,7 @@ variable "j" gets assigned as "i" minus one. Meaning whatever index position "i"
 
 While "j" is less than or equal to 0 (remember "j" is just the index position of "i" minus one, AND temp (the value of the index position that "i" is on) is less than the value of whichever index position "j" is at, we'll progress forward. If either or both of these conditions are false, we'll go to the next iteration of our parent for loop.
 
-If both the previously defined conditions are true, we are going to assign the value of "j" + 1 index position
+If both the previously defined conditions are true, we are going to assign the value of index position "j" + 1 to the value of index position "j." Then we are going to assign j's index position to "j" minus 1. Then, we assign the value of the index position "j" + 1 to "temp." This will perform the swap, and it will continue like this until one or both of our conditions for our while loop are no longer true.
 
 ```JavaScript
 function insertionSort(arr){
@@ -45,11 +45,8 @@ function insertionSort(arr){
    let temp = arr[i];
    while( j >= 0 && temp < arr[j]){
      arr[j + 1] = arr[j];
-     console.log(arr[j+1]);
      j = j - 1;
-     console.log(j);
      arr[j + 1] = temp;
-     console.log(arr[j+1]);
    }
  }
  return arr;
@@ -66,4 +63,4 @@ insertionSort([9,8,7,6]);
 
 #### Read
 
-* 
+* [Insertion Sort for Beginners](https://www.youtube.com/watch?v=OGzPmgsI-pQ)
