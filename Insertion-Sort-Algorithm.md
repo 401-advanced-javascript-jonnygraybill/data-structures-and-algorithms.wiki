@@ -56,3 +56,11 @@ insertionSort([9,8,7,6]);
 
 
 ### Readings and Resources
+
+#### Watch
+
+* [Geeks for Geeks](https://www.youtube.com/watch?v=OGzPmgsI-pQ)
+
+#### Read
+
+* 
