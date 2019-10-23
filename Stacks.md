@@ -17,12 +17,22 @@ class Node {
     }
 }
 
-class Stack {
-    constructor() {
-        this.root = null
-        this.size = 0
-    }
-}
+// Stack class 
+class Stack { 
+  
+    // Array is used to implement stack 
+    constructor() 
+    { 
+        this.items = []; 
+    } 
+  
+    // Functions to be implemented 
+    // push(item) 
+    // pop() 
+    // peek() 
+    // isEmpty() 
+    // printStack() 
+} 
 ```
 
 * Methods
