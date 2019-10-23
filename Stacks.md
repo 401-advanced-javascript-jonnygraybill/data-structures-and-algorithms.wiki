@@ -25,6 +25,7 @@ class Stack {
 
 * Methods
 
+```javascript
 // push function 
 push(element) 
 { 
