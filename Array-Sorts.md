@@ -70,6 +70,11 @@ const quickSort = (
 
 * https://medium.com/techtrument/implementing-merge-sort-in-javascript-898d5f54a234
 
+#### How Work?
+
+* Merge sort is an example of a divide-and-conquer type sorting-algorithm. The input for merge sort is an array of integers of length n, which needs to be sorted, typically from least to greatest. What merge sort does is it splits the unsorted array into two parts and then you recursively apply merge sort to these sub-arrays to further split the arrays until you are left with a bunch of single-element arrays. 
+* Then, you compare single-element arrays to one another before recombining them into a two-element, sorted array (and so on). If you do this repeatedly, eventually you end up with a single, sorted array of length n.
+
 ```javascript
 var unsortedArr = [340, 1, 3, 3, 76, 23, 4, 12, 122, 7642, 646];
 function merge(leftArr, rightArr) {
