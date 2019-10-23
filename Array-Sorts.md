@@ -6,6 +6,7 @@
 const quickSort = (
   unsortedArray,
   comparator = defaultComparator
+
 ) => {
 
   // Create a sortable array to return.
