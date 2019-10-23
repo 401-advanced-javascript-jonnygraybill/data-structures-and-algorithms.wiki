@@ -64,3 +64,64 @@ Size() {
     return this.count - this.lowestCount;
 }
 ```
+
+### Example
+
+```javascript
+class Node {
+    constructor(value) {
+        this.value = value
+        this.next = null
+    }
+}
+
+class Queue {
+    constructor() {
+        this.root = null
+        this.tail = null
+        this.length = 0
+    }
+    
+    
+    enqueue(value) {
+    let node = new Node(value);
+        if (!this.root) {
+            this.root = node;
+            this.tail = node;
+        }
+        else {
+            this.tail.next = node;
+            this.tail = this.tail.next;
+        }
+        this.length++
+  }
+    
+    
+    dequeue() {
+        if (!this.root) {
+            return null
+        }
+
+        this.length--
+        const dequeued = this.root.value
+        this.root = this.root.next
+        return dequeued
+    }
+    
+    
+    front() {
+        let first = this.root.value;
+        return first;
+    }
+    
+    
+    size() {
+        return this.length;
+    }
+    
+    isEmpty() {
+        if (!this.root) {
+            return true;
+        }
+    }
+```
