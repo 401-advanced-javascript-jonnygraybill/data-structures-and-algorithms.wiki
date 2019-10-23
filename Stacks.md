@@ -4,8 +4,9 @@
 
 * Stack is a very useful data structure and has a wide range of application. Stack is a linear data structure in which addition or removal of element follows a particular order i.e. LIFO(Last in First Out).
 
+#### Code
 
-
+* Skeleton
 ```javascript
 class Node {
     constructor(value) {
@@ -19,8 +20,10 @@ class Stack {
         this.root = null
         this.size = 0
     }
+}
+```
 
-    // methods to implement:
+* Methods
 
 // push function 
 push(element) 
@@ -63,6 +66,5 @@ printStack()
     for (var i = 0; i < this.items.length; i++) 
         str += this.items[i] + " "; 
     return str; 
-} 
 }
 ```
