@@ -81,3 +81,64 @@ printStack()
     return str; 
 }
 ```
+
+### Example
+
+```javascript
+class Node {
+    constructor(value) {
+        this.value = value
+        this.next = null
+    }
+}
+
+class Stack {
+    constructor() {
+        this.root = null
+        this.size = 0
+    }
+    
+    push(value) {
+        let node = new Node(value);
+		node.next = this.root;
+    	this.root = node;
+    }
+    
+    pop() {
+        if (!this.root) {
+            return null;
+        }
+        let popped = this.root.value;
+        this.root = this.root.next;
+        return popped;
+    }
+    
+    peek() {
+        if (!this.root) {
+            return null;
+        }
+        let peeked = this.root.value;
+        return peeked;
+    }
+    
+    isEmpty() {
+        if (!this.root) {
+            return true;
+        }
+    }
+    
+    clear() {
+        this.root = null;
+        this.size = 0;
+    }
+
+    // methods to implement:
+
+    // push(value)
+    // pop()
+    // peek()
+    // isEmpty()
+    // clear()
+    // print()
+}
+```
