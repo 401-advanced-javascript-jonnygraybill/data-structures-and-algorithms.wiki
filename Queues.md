@@ -1,6 +1,11 @@
 ### Queues
 
-* 
+* https://initjs.org/implement-a-queue-in-javascript-de306a8821c
+
+#### How Work?
+
+* A queue is like a line at a restaurant. It’s “first in, first out” (FIFO), which means that the item that was put in the queue longest ago is the first item that comes out. “First come, first served.”
+* Most use-cases for a queue are involved with building or utilizing other data structures. One example could be in breadth-first traversal of a tree.
 
 #### Skeleton Code
 
@@ -14,8 +19,9 @@ class Node {
 
 class Queue {
     constructor() {
-        this.root = null
-        this.length = 0
+        this.storage = {}
+        this.count = 0
+        this.lowestCount = 0
     }
 
     // methods to implement:
@@ -25,5 +31,36 @@ class Queue {
     // front()
     // isEmpty()
     // size()
+}
+```
+
+#### Methods
+
+```javascript
+// Adds a value to the end of the chain
+Enqueue(value) {
+    // Check to see if value is defined
+    if (value) {
+        this.storage[this.count] = value;
+        this.count++;
+    }
+}
+
+// Removes a value from the beginning of the chain
+Dequeue() {
+    // Check to see if queue is empty
+    if (this.count - this.lowestCount === 0) {
+        return undefined;
+    }
+
+    var result = this.storage[this.lowestCount];
+    delete this.storage[this.lowestCount];
+    this.lowestCount++;
+    return result;
+}
+
+// Returns the length of the queue
+Size() {
+    return this.count - this.lowestCount;
 }
 ```
