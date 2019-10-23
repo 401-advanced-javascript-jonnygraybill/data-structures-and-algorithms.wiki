@@ -112,6 +112,10 @@ console.log(mergesort(unsortedArr));
 
 * https://initjs.org/insertion-sort-in-javascript-6c48563b4643
 
+#### How Work?
+
+* Insertion sort works by looking at each element within a list (starting with the second element) and comparing it with the item before. If the item before is larger, they are swapped. This continues until the item is smaller at which point we do the same for the next element in the list.
+
 ```javascript
 function insertionSort(array) {
   var length = array.length;
