@@ -1,6 +1,6 @@
 ### Quick Sort
 
-* https://www.guru99.com/quicksort-in-javascript.html
+* https://medium.com/@Charles_Stover/implementing-quicksort-in-javascript-8044a8e2bf39
 
 ```javascript
 const quickSort = (
