@@ -85,3 +85,12 @@ levelOrder() {
 	}
 ```
 
+## Linked List
+
+* Walk through every node in the linked list, until you get to a node that has a "next" link of "null"
+
+``javascript
+while (current.next) {
+current = current.next;
+}
+```
