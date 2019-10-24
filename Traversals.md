@@ -94,3 +94,10 @@ while (current.next) {
 current = current.next;
 }
 ```
+
+* To Remove:
+
+  * If the value to be removed is the head, set the head to the next node
+  * Else, we have to instantiate a "previous" variable that gets assigned to "current"
+  * While current !== value we're looking for, previous = current, and current = current.next
+  * To perform the removal: previous.next = current.next. This removes the node we want without breaking the remaining links between all the remaining nodes.
